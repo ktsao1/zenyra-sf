@@ -350,6 +350,8 @@ html[lang="zh-Hans"] .tier-more li strong { letter-spacing: 0; }
   position: absolute; inset: 0; display: grid; place-items: center;
   border: 1.5px dashed var(--placeholder); border-radius: inherit; background: var(--placeholder-bg); color: var(--placeholder);
 }
+/* Live mode: no amber box; the Sunset ink drawing (brand art, not a borrowed room) holds the frame instead. */
+.is-live .svc-tbd-photo { border: 0; background: url("assets/images/sunset-ink-900.webp") center / cover no-repeat, var(--cream); }
 .svc-tbd-photo span { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .host-services-list { display: grid; align-content: start; gap: 2rem; }
 .service-rows button {

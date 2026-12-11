@@ -4,6 +4,13 @@
 (function () {
   const STORAGE_KEY = 'zenyra-lang';
 
+  // Live mode: anywhere but our previews (localhost, GitHub Pages), [data-tbd] placeholders are hidden, so
+  // unconfirmed content shows as a gap on zenyra-sf.com instead of an amber TBD (Kevin, 2026-12-11). Here in
+  // i18n.js because it is the one script every page loads in <head>. ?tbd=hide / ?tbd=show overrides, for checking.
+  const tbdParam = new URLSearchParams(location.search).get('tbd');
+  const isPreview = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$|\.github\.io$/.test(location.hostname);
+  if (tbdParam === 'hide' || (tbdParam !== 'show' && !isPreview)) document.documentElement.classList.add('is-live');
+
   // Strings that never appear in the HTML (used by main.js).
   const en = {
     'common.menu': 'Menu',
