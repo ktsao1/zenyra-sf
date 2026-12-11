@@ -412,11 +412,8 @@ html[lang="zh-Hans"] .tier-more li strong { letter-spacing: 0; }
 /* Six recognitions since 2026-12-11 (the live site's sixth certificate): one row of six, three per row when they wrap. */
 .host-page .recognition-list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 
-/* The studio tour beside the founder's words: a small portrait clip, captioned at its side. */
-.founder-tour { margin-top: 2rem; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.25rem; align-items: center; }
-.founder-tour video { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: var(--ink); border-radius: var(--radius); }
-.founder-tour figcaption, .path-video figcaption { display: grid; gap: .3rem; color: var(--ink-soft); }
-.founder-tour strong, .path-video strong { font-weight: 500; color: var(--ink); }
+.path-video figcaption { display: grid; gap: .3rem; color: var(--ink-soft); }
+.path-video strong { font-weight: 500; color: var(--ink); }
 
 /* Membership: the equipment video under the plans. The source is 568 px wide, so it never grows past that. */
 .path-video { margin-top: clamp(2rem, 4vw, 3rem); display: grid; grid-template-columns: minmax(0, 568px) minmax(0, 18rem); gap: 1.5rem clamp(1.5rem, 4vw, 3rem); align-items: end; }

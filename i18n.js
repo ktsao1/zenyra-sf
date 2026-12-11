@@ -370,8 +370,6 @@
     'host.pathVideoLabel': '悠然美智能养生设备视频',
     'host.pathVideoCap': '智能设备',
     'host.pathVideoBody': '36 秒，看看探索和体验方案里用到的设备。',
-    'host.tourCap': '走进悠然美',
-    'host.tourBody': '32 秒，带你看看 Ellaine 一手打造的店。',
     'host.grpTitle': '带上你的*团队和朋友*。',
     'host.grpBody': '企业养生日、团队放松、VIP 客户活动和小型私人体验，都可以按你们的需要安排。',
     'rec.6': '奖状',
