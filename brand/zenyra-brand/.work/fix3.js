@@ -1,0 +1,5 @@
+const fs=require("fs");const b=JSON.parse(fs.readFileSync("brand.json"));
+b.review.blind.answers+=" Round 2 (after fixes): head spa for Chinese-speaking SF clients with English as an equal; unhurried, literati, composed; $29 entry cheaper than average, ongoing similar to slightly pricier, premium but approachable; remembered the landscape with 悠然见南山 and 慢慢来。Take your time. Still called generic: the landscape reads as AI-made to a stranger (it is a real 1504 Shen Zhou handscroll), one teal everywhere, the six cards as one template, the seal set in a bold type face rather than seal script, the stock type specimen, the busy monogram at small sizes.";
+b.review.blind.matched=true;
+b.review.open=["Draw the 悠 seal in seal script (篆书) with a carved edge, so it reads as a chop rather than an app icon","Credit the painting visibly where it is used large, so it reads as a real Ming work","Give each member tier one distinct detail beyond tone","Ask the client for a vector logo and permission for a simplified small-size version"];
+fs.writeFileSync("brand.json",JSON.stringify(b,null,1));

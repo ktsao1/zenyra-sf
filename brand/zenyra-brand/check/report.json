@@ -1,0 +1,103 @@
+{
+  "name": "Zenyra",
+  "fails": 6,
+  "warns": 0,
+  "passes": 13,
+  "results": [
+    {
+      "level": "PASS",
+      "area": "strategy",
+      "msg": "one idea, 8 words: \"Unhurried care, in two languages, on Noriega Street.\""
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "the brand colour #019494 (teal) is clear of all 3 competitors (nearest: Nen Head Spa, distance 17.4)."
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#0b4241 on #f6f4ee (text): 10.21"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#f6f4ee on #0b4241 (text): 10.21"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#f6f4ee on #00706f (text): 5.38"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#00706f on #f6f4ee (text): 5.38"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#0b4241 on #7fcecd (text): 6.21"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#f6f4ee on #021313 (text): 17.28"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#f6f4ee on #019494 (large): 3.37"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#019494 on #f6f4ee (large): 3.37"
+    },
+    {
+      "level": "PASS",
+      "area": "colour",
+      "msg": "#0b4241 on #d9c6a3 (text): 6.72"
+    },
+    {
+      "level": "FAIL",
+      "area": "logo",
+      "msg": "logo/primary.svg: contains a raster image. A logo is vector."
+    },
+    {
+      "level": "FAIL",
+      "area": "logo",
+      "msg": "logo/mono.svg: contains a raster image. A logo is vector."
+    },
+    {
+      "level": "FAIL",
+      "area": "logo",
+      "msg": "logo/reversed.svg: contains a raster image. A logo is vector."
+    },
+    {
+      "level": "FAIL",
+      "area": "logo",
+      "msg": "logo/favicon.svg: contains a raster image. A logo is vector."
+    },
+    {
+      "level": "FAIL",
+      "area": "logo",
+      "msg": "logo/symbol.svg: contains a raster image. A logo is vector."
+    },
+    {
+      "level": "PASS",
+      "area": "logo",
+      "msg": "the symbol has 0 points."
+    },
+    {
+      "level": "FAIL",
+      "area": "pixels",
+      "msg": "the favicon's strokes are too thin: only 0% of the shape is thicker than half a pixel at 16 px. Thicken it or simplify it for small sizes."
+    },
+    {
+      "level": "PASS",
+      "area": "pixels",
+      "msg": "the logo holds at its minimum size of 120 px (28% survives)."
+    }
+  ]
+}

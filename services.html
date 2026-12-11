@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The full service menu with regular and member prices (2026-12-11). Prices, names and the 8-session note come
+       from the live site (sale-agent-ai/caters.ai.business, web/zenyra-sf/services.html) and its registration form;
+       see research/live-site-content.md. Same URL as the live page, so old links keep working. -->
+  <title data-i18n="meta.svcTitle">Services &amp; Prices — Zenyra San Francisco</title>
+  <meta name="description" data-i18n-content="meta.svcDescription" content="Head spa, herbal steam, TCM meridian body care and smart wellness equipment at Zenyra in San Francisco’s Sunset District, with regular and member prices.">
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=17">
+  <script src="i18n.js?v=18"></script>
+  <script src="main.js?v=14" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zenyra San Francisco home">
+      <img src="assets/images/zenyra-icon.png" alt="" width="44" height="44">
+      <span class="brand-name">ZENYRA<small>悠然美 · San Francisco</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary" data-i18n-aria="common.navLabel">
+      <a href="services.html" aria-current="page" data-i18n="nav.services">Services</a>
+      <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
+      <a href="index.html#about" data-i18n="nav.about">About</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+      <a href="index.html#visit" data-i18n="nav.visit">Visit</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-switch="en" lang="en">EN</button>
+        <button type="button" data-lang-switch="zh" lang="zh-Hans">中文</button>
+      </div>
+      <a class="button button--small" href="https://zenyra-book.mase.cloud/" target="_blank" rel="noopener" data-book data-i18n="cta.bookShort">Book</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label" data-i18n="common.menu">Menu</span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <a href="services.html" aria-current="page" data-i18n="nav.services">Services</a>
+      <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
+      <a href="index.html#about" data-i18n="nav.about">About</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+      <a href="index.html#visit" data-i18n="nav.visit">Visit</a>
+      <a class="button" href="index.html#begin" data-i18n="cta.bookFirst">Book your first visit</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero shell">
+      <div>
+        <h1 data-i18n="menu.title" data-i18n-rich>Services &amp; <span class="hl">prices</span>.</h1>
+      </div>
+      <p class="lede" data-i18n="menu.lede">Every service, with its regular and member price. New here? Your first visit is $29 for two smart-equipment sessions.</p>
+    </section>
+
+    <!-- Four groups as on the live menu and the registration form. Each row: name and a line about it, then the
+         regular and member price. The column labels repeat on every group so a row never loses its header. -->
+    <div class="menu shell">
+      <section class="menu-group" aria-labelledby="menu-head-title">
+        <header class="menu-group-head">
+          <p class="menu-num">01</p>
+          <h2 id="menu-head-title" data-i18n="menu.g1">Head spa &amp; facial care</h2>
+          <p class="menu-cols" aria-hidden="true"><span data-i18n="menu.regular">Regular</span><span data-i18n="menu.member">Member</span></p>
+        </header>
+        <ul class="menu-list">
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.headSpa">Head Spa</h3><p data-i18n="menu.headSpaBody">60 minutes of scalp care, herbal steam, and a head, neck and shoulder massage.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$129</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$89</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.headSpaSteam">Head Spa + Herbal Steam</h3><p data-i18n="menu.headSpaSteamBody">90 minutes: the head spa, followed by a herbal steam.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$189</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$139</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.facialSteam">Herbal Facial Steam</h3><p data-i18n="menu.facialSteamBody">A restorative herbal steam ritual for the face.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$199</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$129</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.facial">Facial</h3><p data-i18n="menu.facialBody">Treatments and prices are on our separate skin-care menu. Ask us at the studio or by phone.</p></div>
+            <p class="menu-ask"><a href="tel:+14157124366"><span data-i18n="menu.askCall">Call to ask</span></a></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-group" aria-labelledby="menu-steam-title">
+        <header class="menu-group-head">
+          <p class="menu-num">02</p>
+          <h2 id="menu-steam-title" data-i18n="menu.g2">Herbal steam &amp; warming care</h2>
+          <p class="menu-cols" aria-hidden="true"><span data-i18n="menu.regular">Regular</span><span data-i18n="menu.member">Member</span></p>
+        </header>
+        <ul class="menu-list">
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.footSteam">Herbal Foot Steam</h3><p data-i18n="menu.footSteamBody">Comforting warmth for feet and legs.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$89</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$39</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div>
+              <h3 data-i18n="menu.bodySteam">Herbal Body Steam</h3><p data-i18n="menu.bodySteamBody">Full-body herbal steam.</p>
+              <p class="menu-note" data-i18n="menu.bodySteamNote">Seasonal and personalized programs are also available, including an 8-session series. Ask us for details.</p>
+            </div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$299</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$199</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.warming">Full-Body Herbal Warming Care</h3><p data-i18n="menu.warmingBody">A warming herbal ritual for the whole body.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$159</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$99</dd></div></dl>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-group" aria-labelledby="menu-tcm-title">
+        <header class="menu-group-head">
+          <p class="menu-num">03</p>
+          <h2 id="menu-tcm-title" data-i18n="menu.g3">TCM meridian body care</h2>
+          <p class="menu-cols" aria-hidden="true"><span data-i18n="menu.regular">Regular</span><span data-i18n="menu.member">Member</span></p>
+        </header>
+        <ul class="menu-list">
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.tcmBody">TCM Meridian Body Treatment</h3><p data-i18n="menu.tcmBodyBody">Traditional meridian-focused body care.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$129</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$84</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.tcmDeep">TCM Meridian Deep Treatment</h3><p data-i18n="menu.tcmDeepBody">A longer, deeper meridian session.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$198</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$129</dd></div></dl>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-group" aria-labelledby="menu-smart-title">
+        <header class="menu-group-head">
+          <p class="menu-num">04</p>
+          <h2 id="menu-smart-title" data-i18n="menu.g4">Smart wellness equipment</h2>
+          <p class="menu-cols" aria-hidden="true"><span data-i18n="menu.regular">Regular</span><span data-i18n="menu.member">Member</span></p>
+        </header>
+        <ul class="menu-list">
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.pod">Smart Energy Pod 360</h3><p data-i18n="menu.podBody">You lie back on a cushioned bed beneath a warming arch.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$169</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$49</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.leg">Smart Leg Therapy</h3><p data-i18n="menu.legBody">Focused care for tired legs.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$109</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$69</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.hip">Smart Hip Therapy</h3><p data-i18n="menu.hipBody">Focused care for the hips.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$109</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$69</dd></div></dl>
+          </li>
+          <li class="menu-row">
+            <div><h3 data-i18n="menu.pelvic">Smart Pelvic Floor Magnetic Therapy</h3><p data-i18n="menu.pelvicBody">Private, non-invasive pelvic floor care.</p></div>
+            <dl class="menu-prices"><div><dt data-i18n="menu.regular">Regular</dt><dd>$89</dd></div><div><dt data-i18n="menu.member">Member</dt><dd>$39</dd></div></dl>
+          </li>
+        </ul>
+        <p class="menu-first"><strong>$29</strong> <span data-i18n="menu.firstVisit">New here? Try two smart-equipment sessions for $29, or four for $59. One time per person.</span></p>
+      </section>
+
+      <!-- Member prices are the Rhythm Life Member's benefit; plans are joined by phone or in person, so this links
+           to the plans on the home, not to a sign-up. -->
+      <p class="menu-member"><span data-i18n="menu.memberNote">Member prices come with the Rhythm Life Member plan ($499).</span> <a class="text-link" href="index.html#membership" data-i18n="menu.seePlans">See all plans →</a></p>
+      <p class="fine-print menu-fine" data-i18n="menu.fine">Prices are in U.S. dollars and may change. Please confirm current prices, availability and membership eligibility when you book. Wellness services are not medical treatment.</p>
+    </div>
+
+    <!-- The bilingual registration form guests fill in at the front desk, from the live site. -->
+    <section class="form-download shell" aria-labelledby="form-title">
+      <div>
+        <h2 id="form-title" data-i18n="menu.formTitle">Prefer to fill in your form ahead?</h2>
+        <p data-i18n="menu.formBody">Download or print our bilingual registration form and bring it to the front desk. It also lists every service and price.</p>
+        <a class="button button--ghost" href="assets/forms/client-registration-form.png" download="zenyra-registration-form.png" data-i18n="menu.formCta">Download the form</a>
+      </div>
+      <a class="form-preview" href="assets/forms/client-registration-form.png" target="_blank" rel="noopener" aria-label="Open the registration form" data-i18n-aria="menu.formOpen">
+        <img src="assets/forms/client-registration-form.png" alt="Zenyra’s bilingual client registration form, listing each service with its regular and member price" data-i18n-alt="menu.formAlt" width="1101" height="1428" loading="lazy" decoding="async">
+      </a>
+    </section>
+
+    <section class="cta-band shell">
+      <h2 data-i18n="menu.ctaTitle">Not sure where to start?</h2>
+      <a class="button" href="index.html#begin" data-i18n="cta.bookFirst">Book your first visit</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <span class="footer-marks"><img src="assets/images/zenyra-icon.png" alt="" width="56" height="56"></span>
+        <p class="footer-line"><span class="footer-zh" lang="zh-Hans">慢慢来。</span><span data-i18n="footer.line">Take your time.</span></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer" data-i18n-aria="common.footerNav">
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="index.html#visit" data-i18n="nav.visit">Visit</a>
+      </nav>
+      <p class="footer-meta"><span>2560 Noriega St, San Francisco · (415) 712-4366</span><span>© <span data-year></span> Zenyra San Francisco · <span data-i18n="footer.notMedical">Wellness guidance is not medical advice.</span></span></p>
+    </div>
+  </footer>
+</body>
+</html>

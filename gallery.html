@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="i18n.js"></script>
   <script src="main.js" defer></script>
@@ -24,7 +24,7 @@
       <span class="brand-name">ZENYRA<small>悠然美 · San Francisco</small></span>
     </a>
     <nav class="site-nav" aria-label="Primary" data-i18n-aria="common.navLabel">
-      <a href="index.html#services" data-i18n="nav.services">Services</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
       <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
       <a href="index.html#about" data-i18n="nav.about">About</a>
       <a href="gallery.html" aria-current="page" data-i18n="nav.gallery">Gallery</a>
@@ -39,7 +39,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label" data-i18n="common.menu">Menu</span></button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
-      <a href="index.html#services" data-i18n="nav.services">Services</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
       <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
       <a href="index.html#about" data-i18n="nav.about">About</a>
       <a href="gallery.html" aria-current="page" data-i18n="nav.gallery">Gallery</a>
@@ -94,11 +94,11 @@
   <footer class="site-footer">
     <div class="shell footer-grid">
       <div class="footer-brand">
-        <img src="assets/images/zenyra-icon.png" alt="" width="56" height="56">
-        <p data-i18n="footer.line">Care that feels personal. Community that feels local.</p>
+        <span class="footer-marks"><img src="assets/images/zenyra-icon.png" alt="" width="56" height="56"></span>
+        <p class="footer-line"><span class="footer-zh" lang="zh-Hans">慢慢来。</span><span data-i18n="footer.line">Take your time.</span></p>
       </div>
       <nav class="footer-nav" aria-label="Footer" data-i18n-aria="common.footerNav">
-        <a href="index.html#services" data-i18n="nav.services">Services</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
         <a href="index.html#membership" data-i18n="nav.membership">Membership</a>
         <a href="index.html#about" data-i18n="nav.about">About</a>
         <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>

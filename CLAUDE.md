@@ -1,6 +1,8 @@
 # Zenyra — website redesign
 
-Redesign of the website for **Zenyra (悠然美)**, a head spa and wellness studio at 2560 Noriega St in San Francisco's Sunset District, founded by Ellaine Luo. Live WIP site being replaced: https://zenyra-sf.com (we have no source or hosting access — the redesign is built locally from scratch; photos and videos in `assets/` were downloaded from the live site).
+Redesign of the website for **Zenyra (悠然美)**, a head spa and wellness studio at 2560 Noriega St in San Francisco's Sunset District, founded by Ellaine Luo. Live site being replaced: https://zenyra-sf.com. Its source is the static folder `web/zenyra-sf/` in the private repo `sale-agent-ai/caters.ai.business` (one Vercel project serves many client sites from `web/`, routed by hostname; maintained by ZJJ; Kevin can push). It is not a backend: booking (`zenyra-book.mase.cloud`) and the advisor's future backend are separate services.
+
+**Source of truth for facts** (prices, services, hours, plan terms, credentials): that repo, especially `Zenyra SF/business-info.md` and `web/zenyra-sf/services.html`. Our words, layout and flow stay ours ("their facts, our words", Kevin, 2026-12-11). `research/live-site-content.md` is the diff between the two sites and the list of open questions for the client. Deployment there (likely a PR replacing `web/zenyra-sf/`) is not decided yet.
 
 ## Goal
 
@@ -21,7 +23,7 @@ class H(h.SimpleHTTPRequestHandler):
 h.ThreadingHTTPServer(("", 4173), H).serve_forever()'
 ```
 
-- `index.html`, `gallery.html` — pages. Header/footer markup is duplicated across both; change them together. There is no membership page (removed 2026-11-04): every plan is in the home's `#membership` section (four as cards, the two consultation tiers in a disclosure under them), and nav links point there. `index.html` is the home (styles in `home-host.css`, behaviour in `home-host.js`): a welcome hero, then "Three ways to begin" (the AI advisor's instant plan and quote, book online, call), then Services, Membership, About, Visit. It opened on the advisor until Kevin reordered it on 2026-11-04. `index-old.html` is the previous home, kept as a backup: not linked, `noindex`.
+- `index.html`, `services.html`, `gallery.html` — pages. Header/footer markup is duplicated across all three; change them together. `services.html` (2026-12-11) is the full menu, with regular and member prices and the registration form download (`assets/forms/`); nav "Services" points to it. `rhythm.html` only redirects to `index.html#membership` (keeping `?lang=`), so the live site's old URL keeps working. There is no membership page (removed 2026-11-04): every plan is in the home's `#membership` section (four as cards, the two consultation tiers in a disclosure under them), and nav links point there. `index.html` is the home (styles in `home-host.css`, behaviour in `home-host.js`): a welcome hero, then "Three ways to begin" (the AI advisor's instant plan and quote, book online, call), then Services, Membership, About, Visit. It opened on the advisor until Kevin reordered it on 2026-11-04. `index-old.html` is the previous home, kept as a backup: not linked, `noindex`.
 - Preview with no-cache headers so the browser never shows a stale page (see Stack).
 - `styles.css` — all styles; tokens at the top. Design rules: `DESIGN.md`.
 - `i18n.js` — EN/中文. English text lives in the HTML; Chinese lives in the `zh` dictionary keyed by `data-i18n` (text) and `data-i18n-aria|alt|placeholder|title|content` (attributes). Every key used in HTML must exist in `zh`. Language order: `?lang=` → saved choice (localStorage) → browser language → English.
@@ -31,11 +33,12 @@ h.ThreadingHTTPServer(("", 4173), H).serve_forever()'
 
 - **Logo**: `assets/images/zenyra-icon.png` (leaf monogram). Don't redraw or recolor it.
 - **Primary teal `#019494`** (sampled from the logo). It fails contrast for small text, so text and buttons use `--teal-deep` (#00706f); `#019494` carries the logo, large price numerals, rules, and accents.
+- **Brand guidelines** (2026-12-08): `brand/zenyra-brand/` holds the guidelines PDF, `brand.json`, tokens and logo files built around the two fixed elements: ink-teal type, paper and sand, an ink landscape (on the site since 2026-12-09: the Sunset District in teal ink, `assets/images/sunset-ink.webp`, also in the guidelines and board since 2026-12-10; it replaced Shen Zhou's), the leaf-line pattern (membership only) and the tagline 慢慢来。Take your time. The logo files wrap the client's PNG until a vector logo exists. The 悠 seal was removed from the site and guidelines on 2026-12-11: the leaf monogram is the only symbol.
 - Everything else is our choice and can change. The current system (white + cream surfaces, ink type, Inter / Source Serif 4, pill buttons, no shadows, teal as the only colour) is documented in `DESIGN.md` — follow it for new UI.
 
 ## Placeholders
 
-Unconfirmed content is marked visibly so it can't ship unnoticed: `.placeholder-inline` (amber "◌ TBD") and `.placeholder-block` (dashed amber box). Currently placeholder: service prices/durations, Google reviews, WeChat ID, Ambassador/Leader tier benefits, team profiles (not yet on the page). Never invent reviews, prices, or credentials to fill them.
+Unconfirmed content is marked visibly so it can't ship unnoticed: `.placeholder-inline` (amber "◌ TBD") and `.placeholder-block` (dashed amber box). Currently placeholder: Google reviews, WeChat ID, Ambassador/Leader tier benefits, team profiles (not yet on the page). Never invent reviews, prices, or credentials to fill them.
 
 ## Integrations pending
 

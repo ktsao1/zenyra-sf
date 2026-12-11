@@ -1,0 +1,326 @@
+{
+ "name": "Zenyra",
+ "descriptor": "Head spa · 悠然美 · Sunset District, San Francisco",
+ "place": "2560 Noriega St, San Francisco",
+ "lang": "en",
+ "strategy": {
+  "audience": "Sunset District neighbours, mostly Chinese-speaking today, plus English speakers the studio wants to reach, trying a head spa for the first time",
+  "category": "head spa",
+  "competitors": [
+   {
+    "name": "Sunday Headspa",
+    "colour": "#d4897a",
+    "look": "white, rose-terracotta buttons, script wordmark, Haight St",
+    "source": "https://sundayheadspa.com/"
+   },
+   {
+    "name": "Nen Head Spa",
+    "colour": "#b0a991",
+    "look": "khaki ground, sage buttons, black brush-calligraphy 念 logo, Potrero Hill",
+    "source": "https://nenheadspa.com/"
+   },
+   {
+    "name": "Therascalp / Tou Dao Tang",
+    "colour": "#13352d",
+    "look": "deep forest green and parchment, calligraphy hero, Kearny St",
+    "source": "https://toudaotangusa.com/"
+   }
+  ],
+  "onliness": "The only head spa we found in San Francisco's Sunset District, run in Mandarin, Cantonese and English.",
+  "idea": "Unhurried care, in two languages, on Noriega Street.",
+  "personality": [
+   "calm, not sleepy",
+   "bilingual, not translated",
+   "neighbourly, not clinical"
+  ],
+  "proof": [
+   "2560 Noriega St (live site)",
+   "Open daily 9 AM–9 PM, three languages (site copy)",
+   "$29 first visit (client)"
+  ],
+  "promise": "Take your time: we speak your language, and the first visit is $29."
+ },
+ "logo": {
+  "type": "symbol+wordmark",
+  "idea": "The client's leaf monogram, used exactly as supplied, with Zenyra and 悠然美 set beside it at equal weight.",
+  "symbolIdea": "A bodhi leaf drawn in thin teal line, with the letters Z E N Y R A built into its veins. Supplied by the client; not redrawn or recoloured.",
+  "custom": "Nothing in the mark was changed (client requirement). Zenyra is Source Serif 4 SemiBold outlined at -10 tracking; 悠然美 is Noto Serif SC Medium outlined with open tracking.",
+  "files": {
+   "primary": "logo/primary.svg",
+   "mono": "logo/mono.svg",
+   "reversed": "logo/reversed.svg",
+   "favicon": "logo/favicon.svg",
+   "symbol": "logo/symbol.svg"
+  },
+  "clearspace": "the width of the leaf's stem curl on every side, about a tenth of the leaf's height",
+  "minSize": 120,
+  "never": [
+   "recolour the leaf (it is always #019494)",
+   "put the leaf straight on a dark or busy ground: use the paper disc",
+   "stretch, outline or add effects"
+  ]
+ },
+ "colour": {
+  "palette": [
+   {
+    "name": "Paper",
+    "hex": "#f6f4ee",
+    "role": "ground",
+    "share": 45,
+    "use": "pages, cards, the sign"
+   },
+   {
+    "name": "Ink teal",
+    "hex": "#0b4241",
+    "role": "ink",
+    "share": 20,
+    "use": "headlines and text"
+   },
+   {
+    "name": "Teal",
+    "hex": "#019494",
+    "role": "brand",
+    "share": 15,
+    "use": "the logo, large type, member tone 03"
+   },
+   {
+    "name": "Deep teal",
+    "hex": "#00706f",
+    "role": "accent",
+    "share": 5,
+    "use": "buttons, links, small teal text"
+   },
+   {
+    "name": "Seafoam",
+    "hex": "#7fcecd",
+    "role": "support",
+    "share": 5,
+    "use": "member tone 02, quiet grounds"
+   },
+   {
+    "name": "Night",
+    "hex": "#021313",
+    "role": "support",
+    "share": 5,
+    "use": "member tone 06, the darkest card"
+   },
+   {
+    "name": "Sand",
+    "hex": "#d9c6a3",
+    "role": "support",
+    "share": 5,
+    "use": "the one warm note: grounds behind cards and posts, never text"
+   }
+  ],
+  "pairs": [
+   {
+    "fg": "#0b4241",
+    "bg": "#f6f4ee",
+    "use": "text"
+   },
+   {
+    "fg": "#f6f4ee",
+    "bg": "#0b4241",
+    "use": "text"
+   },
+   {
+    "fg": "#f6f4ee",
+    "bg": "#00706f",
+    "use": "text"
+   },
+   {
+    "fg": "#00706f",
+    "bg": "#f6f4ee",
+    "use": "text"
+   },
+   {
+    "fg": "#0b4241",
+    "bg": "#7fcecd",
+    "use": "text"
+   },
+   {
+    "fg": "#f6f4ee",
+    "bg": "#021313",
+    "use": "text"
+   },
+   {
+    "fg": "#f6f4ee",
+    "bg": "#019494",
+    "use": "large"
+   },
+   {
+    "fg": "#019494",
+    "bg": "#f6f4ee",
+    "use": "large"
+   },
+   {
+    "fg": "#0b4241",
+    "bg": "#d9c6a3",
+    "use": "text"
+   }
+  ]
+ },
+ "type": {
+  "display": {
+   "family": "Source Serif 4",
+   "weight": 600,
+   "licence": "OFL-1.1",
+   "files": [
+    "fonts/source-serif-4-600.ttf"
+   ],
+   "why": "A sturdy book serif that sits beside Noto Serif SC at the same size, so English and Chinese read as one voice."
+  },
+  "text": {
+   "family": "Inter",
+   "weight": 400,
+   "licence": "OFL-1.1",
+   "files": [
+    "fonts/inter-400.ttf"
+   ]
+  },
+  "accent": {
+   "family": "Noto Serif SC",
+   "weight": 500,
+   "licence": "OFL-1.1",
+   "files": [
+    "fonts/NotoSerifSC-Medium.otf"
+   ],
+   "why": "The Chinese half of every headline; 900 for short display lines."
+  }
+ },
+ "voice": {
+  "tagline": "慢慢来。Take your time.",
+  "principles": [
+   {
+    "we": "Unhurried",
+    "not": "vague",
+    "example": "Your first visit is two smart-equipment sessions for $29."
+   },
+   {
+    "we": "Bilingual",
+    "not": "translated",
+    "example": "慢慢来。Take your time."
+   },
+   {
+    "we": "Neighbourly",
+    "not": "clinical",
+    "example": "Look for the green 悠然美 sign on Noriega."
+   }
+  ],
+  "lines": {
+   "headline": "慢慢来。Take your time.",
+   "about": "Zenyra 悠然美 is a head spa and wellness studio at 2560 Noriega St in the Sunset. We speak Mandarin, Cantonese and English.",
+   "button": "Book your first visit",
+   "closed": "We are open daily, 9 AM to 9 PM. Call (415) 712-4366 and we will find you a time.",
+   "membership": "Memberships are set up by phone or in person. Call us, or come by Noriega St.",
+   "sign": "悠然美 · Zenyra Head Spa · 头疗"
+  },
+  "words": {
+   "use": [
+    "first visit",
+    "take your time",
+    "慢慢来",
+    "Noriega St",
+    "in person"
+   ],
+   "never": [
+    "luxury",
+    "elevate",
+    "detox",
+    "cure",
+    "hair loss treatment",
+    "ritual"
+   ]
+  }
+ },
+ "imagery": {
+  "idea": "The Sunset District in teal ink on paper, drawn like an ink scroll: the row houses stepping down Noriega's hill toward Ocean Beach, telephone wires, a wind-bent cypress, and the Golden Gate Bridge in the fog. The paper stays paper, the ink goes teal. The leaf-line pattern belongs to membership only.",
+  "rule": "Paper stays paper, ink goes teal, and the leaf monogram is the only symbol. The leaf-line pattern appears only on membership cards and member pages.",
+  "ramps": [
+   "mist"
+  ],
+  "sources": [
+   {
+    "title": "The Sunset in teal ink",
+    "credit": "The Sunset in teal ink, drawn for Zenyra (2026-12-10) by imagery/sunset-ink.py; replaces Shen Zhou's Clouds over the River before Rain (1504, Art Institute of Chicago, CC0).",
+    "licence": "own work"
+   },
+   {
+    "title": "Studio photo",
+    "credit": "Treatment room photo from the client's live site (zenyra-sf.com), used with the client's site content.",
+    "licence": "client-owned"
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "name": "Key visual",
+   "file": "tiles/key.html"
+  },
+  {
+   "name": "Member pattern",
+   "file": "tiles/pattern.html"
+  }
+ ],
+ "applications": [
+  {
+   "name": "Member card · Rhythm Witness",
+   "file": "tiles/member-card.html"
+  },
+  {
+   "name": "The growth path · six tiers",
+   "file": "tiles/growth-path.html"
+  },
+  {
+   "name": "Site hero",
+   "file": "tiles/site-hero.html"
+  },
+  {
+   "name": "Shop sign",
+   "file": "tiles/shop-sign.html"
+  },
+  {
+   "name": "Social post",
+   "file": "tiles/social-post.html"
+  }
+ ],
+ "board": {
+  "columns": 3,
+  "mat": "#232323",
+  "tiles": [
+   "lockup",
+   "visual0",
+   "visual1",
+   "app0",
+   "app1",
+   "app2",
+   "app3",
+   "palette",
+   "type"
+  ]
+ },
+ "fixed": {
+  "logo": "assets/images/zenyra-icon.png, never redrawn or recoloured (client)",
+  "colour": "#019494 (client)"
+ },
+ "review": {
+  "accepted": [
+   "Logo files embed the client PNG: no vector exists and the mark may not be redrawn. These FAILs stand until the client supplies a vector file."
+  ],
+  "blind": {
+   "asked": "What kind of business is this? Who is it for? Three words for its character. What would you expect to pay, compared with its competitors? What is the one thing you remember? Does anything look generic or machine-made?",
+   "answers": "Round 1: a Chinese head spa on Noriega St with tiered membership, for Chinese-speaking locals with English speakers invited; serene, literate, unhurried; similar to or above boutique head spas; remembered the teal ink landscape with 悠然见南山 and the 悠 seal. Called generic: the flat-teal landscape (looked AI-made), the fanned card mockup with clipped cards and shadows, a single-hue palette, the default serif and sans pairing, the busy leaf monogram at small sizes. Round 2 (after fixes): head spa for Chinese-speaking SF clients with English as an equal; unhurried, literati, composed; $29 entry cheaper than average, ongoing similar to slightly pricier, premium but approachable; remembered the landscape with 悠然见南山 and 慢慢来。Take your time. Still called generic: the landscape reads as AI-made to a stranger (it is a real 1504 Shen Zhou handscroll), one teal everywhere, the six cards as one template, the seal set in a bold type face rather than seal script, the stock type specimen, the busy monogram at small sizes.",
+   "matched": true,
+   "changes": "Landscape re-treated as teal ink on paper; cards laid out flat in a grid with no shadows; Sand added as one warm note. Type kept (the site's current faces, per the stay-close brief). Logo is fixed by the client."
+  },
+  "open": [
+   "Give each member tier one distinct detail beyond tone",
+   "Ask the client for a vector logo and permission for a simplified small-size version"
+  ]
+ },
+ "assumed": [
+  "Competitor colours read by eye from homepage screenshots",
+  "No other Sunset District head spa found in one web search; not a verified claim for public copy",
+  "Explorer ($29 first visit) shown as the first card of the growth path; the client may prefer cards to start at Insider"
+ ]
+}

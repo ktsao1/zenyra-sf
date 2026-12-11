@@ -1,0 +1,98 @@
+[
+ {
+  "k": "A",
+  "name": "A · Sunset Fog",
+  "idea": "The Sunset District's fog, sand to teal, as grain gradients behind everything. Tenor Sans capitals, tracked wide, echo the thin letters inside the logo. The fifth element: the leaf's outline used as a window that holds real photos of the studio.",
+  "pal": [
+   [
+    "#019494",
+    "Teal",
+    30
+   ],
+   [
+    "#0b4241",
+    "Night",
+    15
+   ],
+   [
+    "#f3f1eb",
+    "Cream",
+    40,
+    "#28262a"
+   ],
+   [
+    "#d9c6a3",
+    "Sand",
+    10,
+    "#28262a"
+   ],
+   [
+    "#28262a",
+    "Ink",
+    5
+   ]
+  ]
+ },
+ {
+  "k": "B",
+  "name": "B · One Line",
+  "idea": "The logo is drawn in thin line; the system follows it. The leaf's outline and midrib, as one line, repeats as a dense pattern on deep teal (a pattern, never a second logo). Fraunces, a soft serif with weight, sets the name and the headlines.",
+  "pal": [
+   [
+    "#019494",
+    "Teal",
+    30
+   ],
+   [
+    "#0b4241",
+    "Deep teal",
+    30
+   ],
+   [
+    "#f0f8f7",
+    "Mist",
+    30,
+    "#0b4241"
+   ],
+   [
+    "#7fcecd",
+    "Seafoam",
+    5,
+    "#0b4241"
+   ],
+   [
+    "#021313",
+    "Ink",
+    5
+   ]
+  ]
+ },
+ {
+  "k": "C",
+  "name": "C · The Seal",
+  "idea": "Bilingual first: 悠然美 set as large as Zenyra. The brand world is public-domain Ming ink landscapes toned into teal (mist, water, a quiet house). The fifth element: a 悠 seal, stamped once per surface beside the logo, like a painter's chop.",
+  "pal": [
+   [
+    "#019494",
+    "Teal",
+    35
+   ],
+   [
+    "#0b4241",
+    "Ink teal",
+    15
+   ],
+   [
+    "#f6f4ee",
+    "Paper",
+    45,
+    "#28262a"
+   ],
+   [
+    "#3fa3a2",
+    "Wash",
+    5
+   ]
+  ]
+ }
+]

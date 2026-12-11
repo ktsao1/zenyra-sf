@@ -78,6 +78,17 @@ html[lang="zh-Hans"] .host-column h1 { max-width: none; font-size: clamp(2.4rem,
    costs the compositor a transform per frame and nothing more), wandering on long, out-of-step loops. Atmosphere,
    never a fill (DESIGN.md's teal wash); still with reduced motion. */
 .hero-drift { position: absolute; inset: 0 0 auto; height: calc(100svh - var(--header-h)); z-index: -1; pointer-events: none; }
+/* The ink landscape: the Sunset in teal ink on paper (2026-12-09), faded in from the top so the welcome sits in its
+   foggy sky, with the hill of row houses on the left and the Golden Gate Bridge on the right. Behind the drift's light, in front of the paper. */
+.hero-ink {
+  position: absolute; inset: 0 0 auto; height: calc(100svh - var(--header-h)); z-index: -2; pointer-events: none;
+  background: url(assets/images/sunset-ink.webp?v=3) center 70% / cover no-repeat;
+  opacity: .5;
+  /* Faded in from the top and out at the foot, and cleared behind the text column so the lede stays easy to read. */
+  mask-image: linear-gradient(transparent 0, #000 32%, #000 80%, transparent 100%), radial-gradient(ellipse 34rem 60% at 50% 55%, transparent 35%, #000 100%);
+  mask-composite: intersect;
+}
+@media (max-width: 52rem) { .hero-ink { background-image: url(assets/images/sunset-ink-900.webp?v=3); background-position: 8% 70%; opacity: .3; } }
 .hero-drift i { position: absolute; width: 46rem; aspect-ratio: 1; border-radius: 50%; will-change: transform; }
 .hero-drift i:nth-child(1) { left: -10rem; top: -14rem; background: radial-gradient(closest-side, color-mix(in srgb, var(--teal) 20%, transparent), transparent); animation: drift-a 26s ease-in-out infinite alternate; }
 .hero-drift i:nth-child(2) { right: -14rem; top: 2rem; background: radial-gradient(closest-side, color-mix(in srgb, var(--sand) 45%, transparent), transparent); animation: drift-b 32s ease-in-out infinite alternate; }
@@ -101,7 +112,7 @@ html.motion .host-hero { --p: 0; }
   overflow: hidden; transform-origin: 50% 0;
   border-radius: calc(var(--radius-image) * 1.6 * (1 - var(--p)) + var(--radius-image) * .5 * var(--p));
   /* Lifted off the page while it peeks in; the shadow settles to nothing as the window opens flat (--p → 1). */
-  box-shadow: 0 calc(2.25rem * (1 - var(--p))) calc(4.5rem * (1 - var(--p))) calc(-1.25rem * (1 - var(--p))) rgb(40 38 42 / calc(.28 * (1 - var(--p))));
+  box-shadow: 0 calc(2.25rem * (1 - var(--p))) calc(4.5rem * (1 - var(--p))) calc(-1.25rem * (1 - var(--p))) rgb(2 19 19 / calc(.28 * (1 - var(--p))));
   transform:
     translateZ(0)
     rotateX(calc(var(--lean) * (1 - var(--p))))
@@ -256,6 +267,25 @@ html[lang="zh-Hans"] :is(.begin-card, .plan-grid .tier) h3 { letter-spacing: 0; 
 .plan-grid .tier { padding: var(--card-pad); border-color: transparent; }
 /* The first visit keeps the site's one outlined card: "start here". */
 .plan-grid .tier--start { border-color: var(--teal); }
+/* Brand refresh 2026-12-08: the plans are member cards, one tone per tier (paper → seafoam → deep teal → ink teal;
+   the consultation tiers below go to night), each with the leaf-line pattern fading out across its top. The pattern
+   belongs to membership only (brand guidelines). Text pairs all pass AA at their sizes. */
+.plan-grid .tier {
+  --card: var(--surface); --leaf: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-8 -8 80 80%22%3E%3Cpath fill=%22%23019494%22 fill-opacity=%22.22%22 d=%22M30.5,63v-2.62c-13.38,-1.28 -25.02,-6.73 -25.5,-16.38c-0.5,-10 8,-17 18,-24.5c5,-4.5 7.5,-8.5 9,-16.5c1.5,8 4,12 9,16.5c10,7.5 18.5,14.5 18,24.5c-0.48,9.64 -12.12,15.1 -25.5,16.38v2.62zM30.5,57.71v-43.76c-1.34,3.51 -3.28,5.97 -6.24,8.63c-8.6,6.45 -15.91,12.47 -15.48,21.07c0.41,8.24 10.3,12.93 21.72,14.06zM31.88,9h0.24c-0.04,-0.2 -0.08,-0.4 -0.12,-0.61c-0.04,0.21 -0.08,0.41 -0.12,0.61zM33.5,13.95v43.76c11.42,-1.13 21.31,-5.82 21.72,-14.06c0.43,-8.6 -6.88,-14.62 -15.48,-21.07c-2.96,-2.66 -4.9,-5.12 -6.24,-8.63z%22/%3E%3C/svg%3E");
+  background: linear-gradient(transparent, var(--card) 8.5rem), var(--leaf) 0 0 / 2.25rem repeat, var(--card);
+}
+.plan-grid .tier:nth-child(2) { --card: var(--seafoam); }
+.plan-grid .tier:nth-child(2) :is(.tier-num, .tier-prices span, .tier-rule) { color: var(--ink) !important; }
+.plan-grid .tier:nth-child(2) .tier-prices strong { color: var(--ink); }
+.plan-grid .tier:nth-child(2) .tier-rule { border-color: rgb(11 66 65 / .25); }
+.plan-grid .tier:nth-child(n+3) { --leaf: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-8 -8 80 80%22%3E%3Cpath fill=%22%23f6f4ee%22 fill-opacity=%22.14%22 d=%22M30.5,63v-2.62c-13.38,-1.28 -25.02,-6.73 -25.5,-16.38c-0.5,-10 8,-17 18,-24.5c5,-4.5 7.5,-8.5 9,-16.5c1.5,8 4,12 9,16.5c10,7.5 18.5,14.5 18,24.5c-0.48,9.64 -12.12,15.1 -25.5,16.38v2.62zM30.5,57.71v-43.76c-1.34,3.51 -3.28,5.97 -6.24,8.63c-8.6,6.45 -15.91,12.47 -15.48,21.07c0.41,8.24 10.3,12.93 21.72,14.06zM31.88,9h0.24c-0.04,-0.2 -0.08,-0.4 -0.12,-0.61c-0.04,0.21 -0.08,0.41 -0.12,0.61zM33.5,13.95v43.76c11.42,-1.13 21.31,-5.82 21.72,-14.06c0.43,-8.6 -6.88,-14.62 -15.48,-21.07c-2.96,-2.66 -4.9,-5.12 -6.24,-8.63z%22/%3E%3C/svg%3E"); color: var(--cream); }
+.plan-grid .tier:nth-child(3) { --card: var(--teal-deep); }
+.plan-grid .tier:nth-child(4) { --card: var(--ink); }
+.plan-grid .tier:nth-child(n+3) :is(.tier-num, .tier-prices span, .tier-rule) { color: rgb(246 244 238 / .86) !important; }
+.plan-grid .tier:nth-child(n+3) .tier-prices strong { color: var(--cream); }
+.plan-grid .tier:nth-child(n+3) .tier-rule { border-color: rgb(246 244 238 / .25); }
+.plan-grid .tier:nth-child(4) .tier-prices strong { color: var(--seafoam); }
+
 .host-path .host-head { margin-bottom: clamp(2rem, 4vw, 3rem); }
 /* Four plans, four across (styles.css's .tier card). The cards in a row share a height; the price rule and any
    action sit where the content ends. */
@@ -379,6 +409,26 @@ html[lang="zh-Hans"] .tier-more li strong { letter-spacing: 0; }
 .host-page .recognition-list button:is(:hover, :focus-visible) strong { color: var(--teal-deep); }
 .host-page .recognition-list strong { transition: color 300ms var(--ease-out); }
 
+/* Six recognitions since 2026-12-11 (the live site's sixth certificate): one row of six, three per row when they wrap. */
+.host-page .recognition-list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+/* The studio tour beside the founder's words: a small portrait clip, captioned at its side. */
+.founder-tour { margin-top: 2rem; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.25rem; align-items: center; }
+.founder-tour video { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: var(--ink); border-radius: var(--radius); }
+.founder-tour figcaption, .path-video figcaption { display: grid; gap: .3rem; color: var(--ink-soft); }
+.founder-tour strong, .path-video strong { font-weight: 500; color: var(--ink); }
+
+/* Membership: the equipment video under the plans. The source is 568 px wide, so it never grows past that. */
+.path-video { margin-top: clamp(2rem, 4vw, 3rem); display: grid; grid-template-columns: minmax(0, 568px) minmax(0, 18rem); gap: 1.5rem clamp(1.5rem, 4vw, 3rem); align-items: end; }
+.path-video video { width: 100%; height: auto; aspect-ratio: 568 / 320; object-fit: cover; background: var(--ink); border-radius: var(--radius-image); }
+
+/* Teams & groups: styles.css's .groups band, with the home's headline in place of a kicker. */
+.host-page .groups { margin-top: 0; align-items: center; }
+.host-page .groups .text-link { margin-top: 1rem; }
+
+/* Services: the link to the full menu under the rows. */
+.svc-menu-link { margin-top: 1.25rem; }
+
 /* ---------- Visit: details and actions are styles.css's .visit-details / .visit-actions. ---------- */
 .host-visit { padding-block: var(--section); background: var(--cream); }
 .host-visit-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
@@ -397,7 +447,7 @@ html[lang="zh-Hans"] .tier-more li strong { letter-spacing: 0; }
   .begin-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .begin-card--advisor { grid-column: 1 / -1; grid-row: auto; }
   /* The recognitions wrap here, so their hairlines run along the top instead of between columns. */
-  .host-page .recognition-list { gap: 0 1.5rem; }
+  .host-page .recognition-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.5rem; }
   .host-page .recognition-list button, .host-page .recognition-list li:first-child button { padding: 1rem 0 .5rem; border-left: 0; border-top: 1px solid var(--line); }
 }
 
@@ -408,11 +458,13 @@ html[lang="zh-Hans"] .tier-more li strong { letter-spacing: 0; }
   .hero-drift i { width: 28rem; }
   .hero-drift i:nth-child(3) { width: 24rem; }
   .host-services-grid, .host-visit-grid, .begin-grid { grid-template-columns: minmax(0, 1fr); }
+  .path-video { grid-template-columns: minmax(0, 1fr); }
   .host-services-photo { min-height: 0; aspect-ratio: 4 / 5; max-height: 34rem; }
 }
 
 @media (max-width: 36rem) {
   .host-column { gap: 1.5rem; }
+  .host-page .recognition-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .host-column .host-actions { width: 100%; }
   .composer { padding-left: 1.1rem; }
   .composer input { font-size: 1rem; }
@@ -580,3 +632,4 @@ html.motion .founder-copy blockquote.steep.is-steeped { background-size: 2px 100
   .rec-preview { transition: opacity 200ms linear; clip-path: none; }
   .rec-preview img { transition: none; transform: none !important; }
 }
+.plan-grid .tier:nth-child(2) .tier-per { color: var(--ink) !important; }
